@@ -1,5 +1,11 @@
 # Release Notes
 
+## Unreleased
+
+### Removed UserLayer functionality
+
+The `myplacesimport` and `mapuserlayers` bundles and the related `userlayer` layer type handling have been removed. Use the `myfeatures` bundle instead (it supports importing data from files). Remove `myplacesimport` and `mapuserlayers` from your application setups. The user data needs to be migrated to `myfeatures` with an earlier Oskari version before upgrading.
+
 ## 3.4.0
 
 For a full list of changes see:
