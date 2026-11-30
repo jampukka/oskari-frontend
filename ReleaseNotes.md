@@ -1,5 +1,11 @@
 # Release Notes
 
+## Unreleased
+
+### Removed MyPlaces functionality
+
+The `myplaces3` and `mapmyplaces` bundles and the related `myplaces` layer type handling have been removed. Use the `myfeatures` bundle instead. Remove `myplaces3` and `mapmyplaces` from your application setups.
+
 ## 3.4.0
 
 For a full list of changes see:
